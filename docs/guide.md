@@ -1,6 +1,6 @@
 # User guide
 
-This guide describes every window, tool, and setting in Altone 1.0.2. If you are new, start with [Make a song from start to finish](first-song.md).
+This guide describes every window, tool, and setting in Altone 1.0.2b. If you are new, start with [Make a song from start to finish](first-song.md).
 
 On a Mac, use **⌘** where this guide says **Ctrl**, and **Option** where it says **Alt**.
 

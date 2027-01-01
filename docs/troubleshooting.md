@@ -32,7 +32,7 @@ Check that you have the file for your chip, and macOS 13 or later.
 2. Turn on Advanced, open **Edit > Preferences > Sound**, and set **Playback** to **Safest, if you hear crackles**.
 3. Close Altone and open it again.
 
-Altone prepares heavy tracks in the background while you work, and then plays the finished sound. After you change a heavy track, it takes a few seconds until that one is ready again. If a song still crackles, wait a moment and play it again. The export is not affected and always comes out complete.
+Altone prepares heavy tracks in the background while you work, and then plays the finished sound. When the sound has gaps, it prepares more tracks and lets fewer notes ring at once until it is calm again. After you change a heavy track, it takes a few seconds until that one is ready again. If a song still crackles, wait a moment and play it again. The export is not affected and always comes out complete.
 
 ## The microphone does not work
 

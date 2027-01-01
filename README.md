@@ -12,9 +12,9 @@ Get the newest version from the **Releases** section of this page.
 
 | Your computer | File |
 | --- | --- |
-| Windows 10 or 11, 64-bit | `Altone-Setup-1.0.2.exe` |
-| Mac with an Apple chip (M1 or later) | `Altone-1.0.2-mac-apple-chip.zip` |
-| Mac with an Intel processor | `Altone-1.0.2-mac-intel.zip` |
+| Windows 10 or 11, 64-bit | `Altone-1.0.2b-windows.exe` |
+| Mac with an Apple chip (M1 or later) | `Altone-1.0.2b-mac-apple-chip.zip` |
+| Mac with an Intel processor | `Altone-1.0.2b-mac-intel.zip` |
 
 A Mac needs macOS 13 Ventura or later. To find out which chip a Mac has, open **Apple menu > About This Mac**.
 

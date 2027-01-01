@@ -2,7 +2,23 @@
 
 The newest version is at the top. In Altone, **Help > What's new** shows the same notes.
 
-## 1.0.2
+## 1.0.2b
+
+Songs made with 1.0.2a open as before.
+
+### Changed
+
+- Altone fits itself to the computer. A strong one prepares more tracks at once and keeps more of the song ready, and a weak one only what plays next.
+- Exporting is faster on computers with several cores.
+- The Windows file is now called `Altone-1.0.2b-windows.exe`, so you can see which one is yours.
+
+### Fixed
+
+- Songs with more than an hour of recordings can be saved.
+- Now and then a plucked note came out dull.
+- When very many notes rang at once, some were missing from the exported file.
+
+## 1.0.2a
 
 Songs that you save with 1.0.2 can't be opened in an older Altone. Older songs open in 1.0.2 as before.
 

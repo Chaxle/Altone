@@ -6,7 +6,7 @@ Download the file for your computer from the **Releases** section of the project
 
 You need a 64-bit Windows 10 or Windows 11, and about 350 MB of free space.
 
-1. Open `Altone-Setup-1.0.2.exe`.
+1. Open `Altone-1.0.2b-windows.exe`.
 2. If you see **Windows protected your PC**, click **More info**, then **Run anyway**.
 3. Click **Next** or **Install** until Altone is installed, then click **Finish**.
 

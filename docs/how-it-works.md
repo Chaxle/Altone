@@ -44,7 +44,7 @@ An `.altone` file is JSON text in UTF-8:
 ```json
 {
 	"loopline": 1,
-	"app": "1.0.2",
+	"app": "1.0.2b",
 	"project": { "v": 2, "name": "My song", "bpm": 100, "sig": [4, 4], "samples": {}, "tracks": [] },
 	"audio": { "<id>": "<WAV file as base64>" }
 }
@@ -52,7 +52,7 @@ An `.altone` file is JSON text in UTF-8:
 
 - `loopline` was the working title of Altone. It marks the file as a song.
 - `app` is the version that saved it. Files from 1.0.0 don't have it.
-- `project.v` is the version of the format. Altone does not open a file with a higher number than it knows, and says that the song needs a newer Altone. Altone 1.0.2 writes version 2. It opens older songs, but 1.0.1 and 1.0.0 can't open songs saved by 1.0.2.
+- `project.v` is the version of the format. Altone does not open a file with a higher number than it knows, and says that the song needs a newer Altone. Altone 1.0.2b writes version 2. It opens older songs, but 1.0.1 and 1.0.0 can't open songs saved by 1.0.2b.
 
 All times are in quarter notes, called beats here, and not in seconds. A tempo change therefore moves nothing.
 
