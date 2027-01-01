@@ -46,12 +46,12 @@ Where Altone and Adobe Premiere Pro have the same action, the shortcuts are the 
 | Select all | Ctrl+A |
 | Select nothing | Esc |
 | Select notes or clips in a box | Shift+drag |
-| Select several tracks | Ctrl+click, or Shift+click for a range |
+| Select several tracks, or several samples in My samples | Ctrl+click, or Shift+click for a range |
 | Turn snapping on or off (Advanced) | S |
 | Ignore snapping for one drag | Hold Ctrl |
 | Bend a note | Hold Alt and drag its start, middle, or end |
 | Add a node to a bent note | Hold Alt and click the note |
-| Add a node to a track's line | Ctrl+click the line |
+| Add a node to a track's line or to the volume line of a clip | Ctrl+click the line |
 | Remove a note or a node | Double-click it |
 
 ## View

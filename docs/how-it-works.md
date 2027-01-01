@@ -10,8 +10,12 @@ There are four kinds of instruments:
 
 - **Synth:** three oscillators with a filter and envelope
 - **String:** a calculated model of a plucked string
-- **Drums:** kits made by calculation
+- **Drums:** kits made by calculation, or your own sounds on pads
 - **Recorded:** short recordings of real instruments, played faster or slower to reach the notes between them
+
+Simple effects use the parts that the Web Audio API has. The others are small programs that run on the sound thread (an AudioWorklet).
+
+A track that needs a lot of processor time is calculated ahead on another core while you work, and then played like a recording. When you change it, it plays live again at once, and is prepared anew after a few seconds without changes.
 
 Export calculates the song again from the start instead of recording what you hear, so a slow computer gives the same file as a fast one.
 
@@ -40,15 +44,15 @@ An `.altone` file is JSON text in UTF-8:
 ```json
 {
 	"loopline": 1,
-	"app": "1.0.1",
-	"project": { "v": 1, "name": "My song", "bpm": 100, "sig": [4, 4], "samples": {}, "tracks": [] },
+	"app": "1.0.2",
+	"project": { "v": 2, "name": "My song", "bpm": 100, "sig": [4, 4], "samples": {}, "tracks": [] },
 	"audio": { "<id>": "<WAV file as base64>" }
 }
 ```
 
 - `loopline` was the working title of Altone. It marks the file as a song.
 - `app` is the version that saved it. Files from 1.0.0 don't have it.
-- `project.v` is the version of the format. Altone does not open a file with a higher number than it knows, and says that the song needs a newer Altone.
+- `project.v` is the version of the format. Altone does not open a file with a higher number than it knows, and says that the song needs a newer Altone. Altone 1.0.2 writes version 2. It opens older songs, but 1.0.1 and 1.0.0 can't open songs saved by 1.0.2.
 
 All times are in quarter notes, called beats here, and not in seconds. A tempo change therefore moves nothing.
 
@@ -60,18 +64,23 @@ All times are in quarter notes, called beats here, and not in seconds. A tempo c
 | `folders` | Folders in My samples |
 | `key` | The key for new samples |
 | `in`, `out` | The in and out points, or `null` |
-| `master` | Volume of the whole song in dB |
+| `params`, `fx` | Volume and effects of the whole song |
+| `lead` | Beats of pickup before bar 1 |
+| `loopFrom` | Where a repeat starts: `bar1` or `pickup` |
 
 A note is `{ "id", "t", "d", "p", "v", "keys" }`: start, length, pitch as a MIDI number, velocity from 0 to 1, and the nodes of a slide or `null`.
 
-A clip is `{ "id", "sample", "t", "d", "off", "gain", "semi", "fi", "fo", "mute" }`: which sample, start, length, where in the sample it begins, volume in dB, pitch in semitones, fade in, fade out, and mute. A clip that is longer than its sample repeats it.
+A clip is `{ "id", "sample", "t", "d", "off", "gain", "semi", "fi", "fo", "mute" }`: which sample, start, length, where in the sample it begins, volume in dB, pitch in semitones, fade in, fade out, and mute. A clip that is longer than its sample repeats it. `nodes` holds the nodes of its volume and pitch.
 
 A setting in `params` is `{ "v", "keys" }`: its value, and its nodes or `null`.
+
+Samples, tracks, and the song have a list `fx` with their effects in order, and keep the values of those effects in `params`.
+
+A sample with a pickup has `lead`, the beats before its bar 1. Notes in the pickup have negative start times. A drum kit of your own is an instrument with a list of `pads`, each with its pitch, name, and the part of a recording it plays.
 
 ## Limits
 
 - One recording can last ten minutes.
 - Isolate in the Extractor works on up to 60 seconds.
-- Slice at every hit saves up to 32 pieces.
 - Tempo goes from 40 to 220 bpm.
 - Recordings stay in memory without compression. One minute of mono at 48 kHz takes about 11.5 MB, and stereo takes twice that.

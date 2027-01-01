@@ -25,5 +25,12 @@ All recordings are released under [CC0 1.0](https://creativecommons.org/publicdo
 | [Virtuosity Drums](https://github.com/sfzinstruments/virtuosity_drums) | Versilian Studios. Played by Austin McMahon at Virtuosity Musical Instruments in Boston | Jazz drum kit |
 | [Big Rusty Drums](https://github.com/sfzinstruments/karoryfer.big-rusty-drums) | Karoryfer Samples | Vintage rock kit |
 | [Swirly Drums](https://github.com/sfzinstruments/karoryfer.swirly-drums) | Karoryfer Samples | Brushed drum kit |
+| [Emilyguitar](https://github.com/sfzinstruments/karoryfer.emilyguitar) | Karoryfer Samples | Clean electric guitar |
+| [Shinyguitar](https://github.com/sfzinstruments/karoryfer.shinyguitar) | Karoryfer Samples | Steel guitar |
+| [Black And Green Guitars](https://github.com/sfzinstruments/karoryfer.black-and-green-guitars) | Karoryfer Samples | Hollow body guitar and muted guitar |
+| [Growlybass](https://github.com/sfzinstruments/karoryfer.growlybass) | Karoryfer Samples | Electric bass |
+| [Meatbass](https://github.com/sfzinstruments/karoryfer.meatbass) | Karoryfer Samples | Upright bass and bowed double bass |
+| [Spanish Classical Guitar](https://github.com/freepats/spanish-classical-guitar) | FreePats | Nylon guitar |
+| [Ganjo](https://github.com/sfzinstruments/ganjo) | itsclipping | Banjo |
 
 For Altone, the recordings were mixed to mono, filtered, trimmed, matched in loudness, and saved as MP3.

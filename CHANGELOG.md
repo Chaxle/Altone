@@ -2,6 +2,37 @@
 
 The newest version is at the top. In Altone, **Help > What's new** shows the same notes.
 
+## 1.0.2
+
+Songs that you save with 1.0.2 can't be opened in an older Altone. Older songs open in 1.0.2 as before.
+
+### New
+
+- **30 effects** in a new **Effects** tab of the Library. Drag one onto a sample, a track, or the whole song.
+- **Echo and Reverb have their own settings**, such as the time between repeats and the size of the room.
+- **A mixer.** Open it with the button above the song volume, or drag the left edge of that panel.
+- **A volume line on every sample in the timeline.** Drag it, or add nodes with the Pen.
+- **Stopwatches everywhere.** In Advanced, every setting of a sample, sound, or effect can change over time.
+- **Recorded guitars and basses:** nylon, steel, clean electric, hollow body, muted, banjo, electric bass, upright bass, and bowed bass. New electric guitars with a crunch or distorted amplifier.
+- **Your own drum kits.** Put any sounds on the pads, or cut a recording into pieces and move the cuts before you use them.
+- **Pickup:** notes that start before bar 1, for a sample and for the song.
+- **Loop smoothly** in Export makes a file that repeats without a gap. The intro and the loop can be two files.
+- **Export many sounds or sections at once**, each as its own file.
+- **Open a song by double-clicking its file**, or from a zip.
+- On a Mac, Altone offers once to move itself to Applications.
+
+### Changed
+
+- Every panel edge can be dragged. **Reset layout** in the **View** menu puts them back.
+- Drums that still ring at the end of a loop now ring on into the next round. Songs made before can sound a little fuller at those places.
+- Songs with many effects need less computer power, because Altone prepares heavy tracks while you work.
+- **Slice at every hit** in the Extractor is now **Cut at every hit**. It shows the cuts before it saves anything.
+
+### Fixed
+
+- In some browsers, the second microphone recording could be silent or broken.
+- Picking several samples in **My samples** with Shift or Ctrl now always starts from the right one.
+
 ## 1.0.1
 
 ### New

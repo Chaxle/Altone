@@ -12,9 +12,9 @@ Get the newest version from the **Releases** section of this page.
 
 | Your computer | File |
 | --- | --- |
-| Windows 10 or 11, 64-bit | `Altone-Setup-1.0.1.exe` |
-| Mac with an Apple chip (M1 or later) | `Altone-1.0.1-mac-apple-chip.zip` |
-| Mac with an Intel processor | `Altone-1.0.1-mac-intel.zip` |
+| Windows 10 or 11, 64-bit | `Altone-Setup-1.0.2.exe` |
+| Mac with an Apple chip (M1 or later) | `Altone-1.0.2-mac-apple-chip.zip` |
+| Mac with an Intel processor | `Altone-1.0.2-mac-intel.zip` |
 
 A Mac needs macOS 13 Ventura or later. To find out which chip a Mac has, open **Apple menu > About This Mac**.
 
@@ -23,12 +23,13 @@ A Mac needs macOS 13 Ventura or later. To find out which chip a Mac has, open **
 ## What you can do
 
 - **Write notes** in an editor with a piano down the side. Altone can keep every note in key for you.
-- **Pick from 82 instruments and 41 loops.** Many of the instruments are recordings of real ones.
+- **Pick from 88 instruments and 41 loops.** Many of the instruments are recordings of real ones, such as pianos, guitars, strings, and drums.
 - **Bend notes** by dragging them, so one note slides into the next.
 - **Record** your voice, an instrument, a MIDI keyboard or the keys of your computer keyboard.
 - **Take a piece out of any recording** and use it in your song. You can keep only the drums, the middle, the lows and more.
-- **Mix** with volume, reverb, echo, drive, tone, compression and ducking. Every track setting can change over time.
-- **Export** as MP3, WAV, FLAC or MIDI, as one file or one file for each track.
+- **Build your own drum kit** from any sounds, or cut a recording into pieces and play them.
+- **Mix** with a mixer and 30 effects, on one sample, one track or the whole song. Every setting can change over time.
+- **Export** as MP3, WAV, FLAC or MIDI, as one file or one file for each track. Music for a game or a video can repeat without a gap.
 
 Altone is available in English, Mandarin (Simplified) and Russian.
 
@@ -70,4 +71,4 @@ Altone was created, designed and directed by Charlie Mersereau.
 
 It was programmed with Claude, an AI model made by Anthropic. The logo drawing, the built-in loops, the demo song and the translations were also made with Claude, under Charlie's direction.
 
-The recorded instruments are performances by real musicians, published by Versilian Studios and Karoryfer Samples. [Third-party software and sounds](THIRD-PARTY.md) lists every source and license.
+The recorded instruments are performances by real musicians, published by Versilian Studios, Karoryfer Samples, FreePats and itsclipping. [Third-party software and sounds](THIRD-PARTY.md) lists every source and license.

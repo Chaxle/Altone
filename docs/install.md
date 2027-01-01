@@ -6,7 +6,7 @@ Download the file for your computer from the **Releases** section of the project
 
 You need a 64-bit Windows 10 or Windows 11, and about 350 MB of free space.
 
-1. Open `Altone-Setup-1.0.1.exe`.
+1. Open `Altone-Setup-1.0.2.exe`.
 2. If you see **Windows protected your PC**, click **More info**, then **Run anyway**.
 3. Click **Next** or **Install** until Altone is installed, then click **Finish**.
 
@@ -24,10 +24,12 @@ The zip has no installer in it. What you unpack is Altone itself.
 
 1. Double-click the `.zip` file to unpack it. If the Mac names it **Altone 2**, an older Altone is in the same folder. Rename the new one to **Altone**.
 2. Drag **Altone** to your **Applications** folder. If your Mac asks, choose **Replace**.
-3. Open Altone. macOS says that it can't check the app. Close the message, and don't move Altone to the Trash.
+3. Open Altone from **Applications**. macOS says that it can't check the app. Close the message, and don't move Altone to the Trash.
 4. Open **System Settings > Privacy & Security** and scroll down to **Security**.
 5. Next to the message about Altone, click **Open Anyway**. The button stays there for about an hour after you tried to open the app.
 6. Confirm with your password.
+
+If you open Altone from another folder, it offers once to move itself to **Applications** and to replace the older version there.
 
 You only do this once for each version. Apple describes the same steps in [Open a Mac app from an unidentified developer](https://support.apple.com/guide/mac-help/open-a-mac-app-from-an-unidentified-developer-mh40616/mac).
 

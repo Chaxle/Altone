@@ -32,7 +32,7 @@ Check that you have the file for your chip, and macOS 13 or later.
 2. Turn on Advanced, open **Edit > Preferences > Sound**, and set **Playback** to **Safest, if you hear crackles**.
 3. Close Altone and open it again.
 
-Altone makes all sound on one processor core. Songs with around 30 tracks and many effects can be too much for some computers. The export is not affected and always comes out complete.
+Altone prepares heavy tracks in the background while you work, and then plays the finished sound. After you change a heavy track, it takes a few seconds until that one is ready again. If a song still crackles, wait a moment and play it again. The export is not affected and always comes out complete.
 
 ## The microphone does not work
 
@@ -59,6 +59,14 @@ Connect it before you open the Recorder. Then choose it from the input list, whi
 ## A sound file does not open
 
 Try a WAV, MP3, OGG, or M4A file. Files with copy protection, such as downloads from streaming services, can't be opened.
+
+## My loop has a gap
+
+Export it as WAV with **Ending** set to **Loop smoothly**. MP3 files always have a short silence, and so do many players between two rounds. Use the preview in the Export window to hear the loop itself.
+
+## I can't hear the first notes of my song
+
+A sample at bar 1 that has a pickup needs room before bar 1. Open the **Song** tab and set **Pickup** there.
 
 ## My problem is not here
 

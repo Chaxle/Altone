@@ -1,6 +1,6 @@
 # User guide
 
-This guide describes every window, tool, and setting in Altone 1.0.1. If you are new, start with [Make a song from start to finish](first-song.md).
+This guide describes every window, tool, and setting in Altone 1.0.2. If you are new, start with [Make a song from start to finish](first-song.md).
 
 On a Mac, use **⌘** where this guide says **Ctrl**, and **Option** where it says **Alt**.
 
@@ -12,9 +12,14 @@ On a Mac, use **⌘** where this guide says **Ctrl**, and **Option** where it sa
 - [Library](#library)
 - [Timeline](#timeline)
 - [Editor for notes](#editor-for-notes)
+- [Pickup: notes before bar 1](#pickup-notes-before-bar-1)
+- [Your own drum kit](#your-own-drum-kit)
 - [Editor for recordings](#editor-for-recordings)
 - [Recorder](#recorder)
 - [Extractor](#extractor)
+- [Mixer](#mixer)
+- [Effects](#effects)
+- [Settings of the song](#settings-of-the-song)
 - [Settings of a track](#settings-of-a-track)
 - [Settings of a sample](#settings-of-a-sample)
 - [Settings of a sound](#settings-of-a-sound)
@@ -36,6 +41,8 @@ On a Mac, use **⌘** where this guide says **Ctrl**, and **Option** where it sa
 | Section | A named part of the song, such as a verse |
 | Node | A point that sets a value at one moment, so that the value can change over time |
 | Slide | A note that bends to another pitch |
+| Pickup | Notes that start before bar 1 and lead into it |
+| Pad | One row of a drum kit, with one sound on it |
 
 **Editing a sample changes every copy of it.** To change one copy only, right-click its clip and choose **Make unique** first.
 
@@ -43,13 +50,13 @@ On a Mac, use **⌘** where this guide says **Ctrl**, and **Option** where it sa
 
 ![Altone in Advanced](images/advanced.png)
 
-- **Library** on the left holds instruments, your samples, and loops.
+- **Library** on the left holds instruments, your samples, loops, and effects.
 - **Editor**, **Recorder**, and **Extractor** share the middle.
-- **Track**, **Sample**, and **Sound** on the right hold the settings of what you selected.
-- **Timeline** at the bottom is your song. The tools are on its left. The volume of the whole song is on its right.
+- **Song**, **Track**, **Sample**, and **Sound** on the right hold the settings of the song and of what you selected.
+- **Timeline** at the bottom is your song. The tools are on its left. The volume of the whole song is on its right, with a button above it that opens the [mixer](#mixer).
 - The line at the very bottom tells you what you can do with the thing under the pointer.
 
-Drag the edges between the panels to resize them. Press the `` ` `` key for a taller timeline, and again to go back.
+Drag the edges between the panels to resize them. **View > Reset layout** puts them back. Press the `` ` `` key for a taller timeline, and again to go back.
 
 Blue numbers are controls. Drag them sideways to change them, or click to type a number. Right-click almost anything to see everything you can do with it.
 
@@ -64,22 +71,26 @@ These are in Advanced only:
 - turning snapping off, triplets, and exact lengths in beats
 - **Slip**, **Quantize**, **Double length**, and **Halve length** in the Editor
 - **Lock** on tracks
-- the pan, low cut, drive, pitch, compressor, and ducking of a track
+- the pan and pitch of a track, and the stopwatches beside the settings of samples, sounds, and effects
 - the row of stems that shows how loud each note is
 - all scales (Simplified shows four)
 - section tempo, microphone channels, and the timing test
-- exact start and end, **Custom range**, **Slice at every hit**, and **Save as playable instrument** in the Extractor
+- exact start and end, **Custom range**, **Cut at every hit**, and **Save as playable instrument** in the Extractor
 - the **Editing**, **Sound**, and **Export** pages of Preferences
 
 ## Library
 
 ![The Loops tab of the Library](images/loops.png)
 
-**Instruments** has 82 sounds in families such as Keys, Guitars, Strings, and Drums. "Recorded" marks recordings of real instruments. The others are made by Altone. Click a name to hear it. Press **+** to use it in the sample that is open in the Editor, or drag it onto a track to start a new sample with it. Previews stay silent while the song plays.
+**Instruments** has 88 sounds in families such as Keys, Guitars, Strings, and Drums. "Recorded" marks recordings of real instruments. The others are made by Altone. Click a name to hear it. Press **+** to use it in the sample that is open in the Editor, or drag it onto a track to start a new sample with it. Previews stay silent while the song plays.
 
 **My samples** lists the samples in this song. Drag them into folders to sort them. **+** adds one to the timeline at the playhead. The sounds from your [Sounds folder](#songs-and-files) are here too, in every song.
 
 **Loops** has 41 ready-made pieces in five groups: Beats, Bass, Chords, Melody, and Textures. Pick a key at the top and they play in that key. They are made of notes, so you can edit them.
+
+**Effects** has 30 effects in seven groups. Click one to hear what it does, and drag it to where you want it. See [Effects](#effects).
+
+To pick several samples, hold **Ctrl** or **Shift** and click them. You can then drag them together, or right-click them to export each as a file, make a drum kit with them, or delete them.
 
 **Show copies**, in the right-click menu of a sample, marks every place where the song uses it.
 
@@ -116,6 +127,7 @@ These are in Advanced only:
 - **Loop:** drag its right edge past the end. It repeats for as long as you pull.
 - **Trim:** drag an edge inward.
 - **Fade:** drag the small squares in the top corners of a selected clip.
+- **Volume line:** drag the thin line across a clip up or down to make that clip louder or quieter. Hold **Ctrl** and click the line to add a node, or click it with the Pen. Then drag the nodes to change the volume inside the clip.
 - **Edit:** double-click it.
 - **Select several:** Shift-click them, or drag a box.
 - **Split** at the playhead with **Ctrl+K**.
@@ -145,6 +157,8 @@ Drag across the song with the Section tool to make a section. Drag a section to 
 
 Right-click a node to choose how the value moves to the next one: **Linear**, **Bezier**, **Ease in**, **Ease out**, or **Hold**. Click the stopwatch again to remove all nodes and keep the current value.
 
+In Advanced, the settings of samples, sounds, and effects have stopwatches too. Nodes in a sample repeat with it.
+
 ## Editor for notes
 
 ![The Editor with sliding notes](images/editor.png)
@@ -159,6 +173,35 @@ Click the grid to place a note, or drag right for a longer one. Drag a note to m
 - **Generate** fills the sample with a new beat, bassline, chords, or melody. Undo brings your notes back.
 - **More** changes many notes at once: quantize to the grid, humanize, double or halve the length, move by an octave, straighten slides, or clear.
 - **Slip** (key **Y**, in Advanced) moves all notes earlier or later when you drag. Notes that leave one end come back at the other.
+
+## Pickup: notes before bar 1
+
+![A sample with a pickup in the Editor](images/pickup.png)
+
+Many melodies start a little early, before the first strong beat. Such a start is called a pickup. To add one to a sample of notes, drag the start marker in the ruler of the Editor to the left, or set **Pickup** in the **Sample** tab. Then place notes in the new space.
+
+- Bar 1 stays where it is on the timeline. The pickup plays just before it, over whatever is there, and the timeline shows it in a lighter shade.
+- When the sample repeats, its pickup leads into every round. In Advanced, turn off **Pickup before every round** to play it only once.
+- A pickup at the very start of the song needs room. Set **Pickup** in the **Song** tab, or right-click the ruler and choose **Add a pickup before bar 1**. The song then starts there, and bar 1 is still called bar 1. **Repeat from** decides whether the pickup plays again when the song repeats.
+
+Recordings have no pickup. Put them where you want them on the timeline.
+
+## Your own drum kit
+
+![A drum kit with its pads](images/kit.png)
+
+Press **New drum kit** in **Instruments**. The Editor shows one row for each pad. Drop sounds on the rows, one or several at a time, from **My samples** or from a folder on your computer. Then place notes as with any other kit.
+
+You can also select several recordings in **My samples**, right-click them, and choose **New drum kit with these**. To change a kit that came with Altone, open its **Sound** tab and press **Change the pads**.
+
+Click a pad in the **Sound** tab to set its name, volume, pitch, and length. **Stopped by** lets one pad cut another off, the way a closed hat stops an open one.
+
+**Cut a recording into a kit (Advanced):**
+
+1. Open the recording in the [Extractor](#extractor) and press **Cut at every hit**. Lines appear where sounds start.
+2. Drag the slider to find more or fewer hits.
+3. Drag a line to move it, click to add one, and press **Delete** to remove the last one you touched. Click a piece to hear it, and untick the pieces you don't want.
+4. Press **Put on drum pads**, or **Make separate samples**.
 
 ## Editor for recordings
 
@@ -218,21 +261,60 @@ The Extractor takes a part out of a recording and makes a sample of it. It opens
 
 Isolate works on up to 60 seconds at a time. It separates by frequency and by stereo position. It can't take a finished song apart into a clean vocal and clean drums.
 
-**Match song tempo** makes the recording faster or slower to fit your song. In Advanced, **Save as playable instrument** lets you play the sound as notes, and **Slice at every hit** saves up to 32 pieces.
+**Match song tempo** makes the recording faster or slower to fit your song. In Advanced, **Save as playable instrument** lets you play the sound as notes, and **Cut at every hit** cuts it into [pieces for a drum kit](#your-own-drum-kit).
 
 Only use recordings that you made or are allowed to use.
+
+## Mixer
+
+![The mixer beside the timeline](images/mixer.png)
+
+The mixer shows every track side by side, so you can balance a song while it plays. Open it with the button above the volume at the bottom right, with **View > Show mixer**, or by dragging the left edge of the volume panel.
+
+Each track has a list of its effects, a control for left and right, a volume slider with a level meter, and **M** and **S**. Click a track to see its settings on the right. Tracks in a group have a line in the color of the group above them. The last strip is the whole song.
+
+## Effects
+
+![The Effects tab of the Library, and the effects of a track](images/effects.png)
+
+An effect changes how something sounds. Where you put it decides what it changes:
+
+| Put it on | What it changes |
+| --- | --- |
+| A sample, on the timeline or in **My samples** | That sound, in every copy |
+| A track, or its strip in the mixer | Everything on the track |
+| The song volume, or the **Song** tab | Everything you hear, and every export |
+
+Drag an effect from the Library, press its **+**, or press **Add effect** in the settings on the right. Each effect there has a switch to turn it off and on, a list of ready-made versions, and its own settings. Drag an effect up or down to change the order. The sound goes through them from top to bottom.
+
+| Group | Effects |
+| --- | --- |
+| Space | Reverb, Echo, Shimmer, Stereo width |
+| Movement | Chorus, Phaser, Flanger, Tremolo, Vibrato, Auto-pan, Rotary speaker |
+| Grit | Drive, Guitar amp, Lo-fi, Bitcrusher, Ring modulator |
+| Tone | EQ, Auto-filter, Exciter |
+| Loudness | Compressor, Ducking, Limiter, Punch |
+| Clean-up | Noise gate, Noise reduction, De-esser |
+| Pitch and rhythm | Pitch shift, Harmony, Stutter, Rhythm gate |
+
+- **Reverb** has six rooms, a length, a brightness, and a delay before it starts.
+- **Echo** repeats in time with the song, or after a number of milliseconds. It can bounce between left and right.
+- **EQ** makes the bass, mids, and treble louder or softer.
+- **Compressor** brings loud and quiet notes closer together. Start with **Even out**, **Punchy**, or **Squash**.
+- **Ducking** makes a track quieter for a moment whenever another track plays. A bass that ducks under the drums leaves room for the kick. It works on tracks only.
+
+## Settings of the song
+
+Click the song volume at the bottom right, or open **Song**. It holds the volume of the whole song, its effects, and its [pickup](#pickup-notes-before-bar-1). Double-click the volume for 0 dB.
 
 ## Settings of a track
 
 Select a track and open **Track**.
 
-- **Effect controls:** volume, pan, brightness, low cut, reverb, echo, drive, and pitch. Click a stopwatch to [change a setting over time](#nodes-change-a-setting-over-time).
+- **Track:** volume, and in Advanced also pan and pitch. Click a stopwatch to [change a setting over time](#nodes-change-a-setting-over-time).
 - **Looks:** ready-made settings. **Clean**, **Warm**, **Spacious**, **Lo-fi**, **Far away**, and **Radio**.
-- **Tone (EQ):** makes the bass, mids, and treble louder or softer. In Advanced you also choose where each of them begins.
-- **Compressor:** brings loud and quiet notes closer together. Start with **Even out**, **Punchy**, or **Squash**.
-- **Ducking:** makes this track quieter for a moment whenever another track plays. A bass that ducks under the drums leaves room for the kick.
-
-The slider beside the timeline sets the volume of the whole song, in the export too. Double-click it for 0 dB.
+- **Tone:** makes the bass, mids, and treble louder or softer. In Advanced it is the EQ effect, and you also choose where each of them begins.
+- **Effects:** everything you put on this track. See [Effects](#effects).
 
 ## Settings of a sample
 
@@ -242,6 +324,8 @@ Select a clip and open **Sample**.
 
 - **Key** and **Swing** belong to the sample, so every copy changes. Swing plays every second step a little late. The notes stay where they are on the grid.
 - **Time** sets where the clip starts, how long it is, and where in the sample it begins.
+- **Pickup** makes [room for notes before bar 1](#pickup-notes-before-bar-1).
+- **Effects** change this sample, in every copy.
 - **This copy** has the volume, pitch, fades, and mute of this clip only.
 
 When several clips are selected, a change applies to all of them. You can also give all of them the same sound from here.
@@ -255,6 +339,7 @@ In Simplified you see the settings that change the sound the most, such as brigh
 - **Synth:** three oscillators, custom wave, thickness, FM amount, envelope, filter, and vibrato
 - **Plucked strings:** how bright the string is, how fast it fades, and how much the body of the instrument adds
 - **Drum kits:** tuning, length, and snap
+- **Your own drum kits:** [the pads](#your-own-drum-kit)
 - **Recorded instruments:** envelope, filter, and vibrato
 
 ## Copy settings and paste settings
@@ -291,11 +376,24 @@ Press **Export** or **Ctrl+M**.
 | FLAC | Full quality in a smaller file than WAV |
 | MIDI | Going on in another music program. Only the notes, no sound |
 
-- **Part** exports the whole song, one section, or the part between the in and out points. The file name follows the part you pick.
+- **Part** exports the whole song, one section, or the part between the in and out points. The file name follows the part you pick. **Several sections, a file for each** exports as many sections as you tick, in one go.
 - **Tracks** makes one file, or a file for each track.
-- **More options** has the sample rate, mono or stereo, loudness, the ending, which tracks to include, and the title, artist, album, and year. **As loud as it can go** raises the volume until the loudest moment reaches the limit. Tick **Same as file** to use the file name as the title.
+- **Ending** lets the last sound fade, stops at the end, or makes a [loop](#make-a-loop-that-repeats-without-a-gap).
+- **More options** has the sample rate, mono or stereo, loudness, which tracks to include, and the title, artist, album, and year. **As loud as it can go** raises the volume until the loudest moment reaches the limit. Tick **Same as file** to use the file name as the title.
 
 Exports go to `Music/Altone/Exports` unless you choose another folder. Altone never replaces an export that is already there. It adds a number to the name.
+
+### Make a loop that repeats without a gap
+
+Set **Ending** to **Loop smoothly** when the file will repeat, for example in a game or behind a video. What still sounds at the end goes on at the beginning, so you don't hear where it starts over. Play the preview to check it. It repeats until you stop it.
+
+Choose WAV for loops. MP3 always adds a short silence. A WAV from Altone also holds the loop points that some game engines and samplers read.
+
+With a pickup, or when you tick **Intro and loop as two files**, you get one file to play once and one to repeat after it. The window shows both names before you export. **Preferences > Export** sets the words in them.
+
+### Export many sounds at once
+
+Select several samples in **My samples**, or several clips on the timeline. Right-click one of them and choose **Export each as a file...**. You can change each name, listen to each sound, and untick the ones you don't want.
 
 ## Songs and files
 
@@ -309,6 +407,8 @@ Everything is in the `Altone` folder inside your computer's Music folder:
 | `Sounds` | Sound files you put here show up in **My samples** in every song |
 | `Exports` | The files that Export makes |
 | `Safety copies` | How each song was before you last saved it. Altone keeps three for each song |
+
+To open a song, you can also double-click its `.altone` file, or drop it on Altone. A zip with one song in it works too.
 
 To move a song to another computer, copy its `.altone` file. To go back to a safety copy, choose **File > Open song**, press **Open a file...**, and pick the copy.
 
@@ -327,7 +427,7 @@ Open **Edit > Preferences** or press **Ctrl+,**. On a Mac it is also in the **Al
 | Editing | What Space plays, snapping, Stay in key, and the length and key of new samples |
 | Sound | Speakers, preview volume, and safer playback if you hear crackles |
 | Recording | Microphone, mono or stereo, count-in, metronome, and the timing test |
-| Export | Folder, file type, quality, and your artist name |
+| Export | Folder, file type, quality, your artist name, and the names of intro and loop files |
 | Files | Where songs and sounds are, and how many safety copies to keep |
 
 **Reset to defaults** resets the page you are on.
