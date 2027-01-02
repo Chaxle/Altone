@@ -5,7 +5,7 @@ In twelve steps you will turn a ready-made beat into a short song with your own 
 1. Start Altone. If the welcome screen is not open, choose **Help > Welcome screen**.
 2. Choose **Begin with a beat**. You see four tracks: drums, bass, chords and an empty melody.
 3. Press **Shift+Space** to hear it. Press it again to stop.
-4. On the timeline, double-click the empty **Melody** track, close to its left end. A new sample appears there and opens in the **Editor** in the middle.
+4. On the timeline, double-click the empty **Melody** track, close to its left end. A new sample appears there and opens in the **Notes** tab in the middle.
 5. Click the grid to place notes. Higher rows are higher notes. **Stay in key** is on, so every note you place fits the song.
 6. Press **Space** to hear the melody alone. Drag notes to move them. Double-click a note to remove it.
 7. Pick a sound for the melody. Open **Instruments** on the left, click one to hear it, and press its **+** to use it.
@@ -19,6 +19,6 @@ If something goes wrong, press **Ctrl+Z** to undo. You can undo many steps.
 
 ## What to try next
 
-- [Record your voice](guide.md#recorder) over what you made.
+- [Record your voice](guide.md#record-with-a-microphone) over what you made.
 - [Name the parts of your song](guide.md#sections) and move them around.
 - [Make a sound change over time](guide.md#nodes-change-a-setting-over-time), such as an echo that grows.

@@ -6,15 +6,17 @@ It is made for people who have never made music on a computer. It starts in Simp
 
 ![The Altone window with a song open: sounds on the left, the note editor in the middle, sound settings on the right and the timeline below](docs/images/altone.png)
 
+![The Audio tab with a recording cut into six pieces](docs/images/audio.png)
+
 ## Download
 
 Get the newest version from the **Releases** section of this page.
 
 | Your computer | File |
 | --- | --- |
-| Windows 10 or 11, 64-bit | `Altone-1.0.2b-windows.exe` |
-| Mac with an Apple chip (M1 or later) | `Altone-1.0.2b-mac-apple-chip.zip` |
-| Mac with an Intel processor | `Altone-1.0.2b-mac-intel.zip` |
+| Windows 10 or 11, 64-bit | `Altone-1.0.3d-windows.exe` |
+| Mac with an Apple chip (M1 or later) | `Altone-1.0.3d-mac-apple-chip.zip` |
+| Mac with an Intel processor | `Altone-1.0.3d-mac-intel.zip` |
 
 A Mac needs macOS 13 Ventura or later. To find out which chip a Mac has, open **Apple menu > About This Mac**.
 
@@ -25,11 +27,14 @@ A Mac needs macOS 13 Ventura or later. To find out which chip a Mac has, open **
 - **Write notes** in an editor with a piano down the side. Altone can keep every note in key for you.
 - **Pick from 88 instruments and 41 loops.** Many of the instruments are recordings of real ones, such as pianos, guitars, strings, and drums.
 - **Bend notes** by dragging them, so one note slides into the next.
-- **Record** your voice, an instrument, a MIDI keyboard or the keys of your computer keyboard.
-- **Take a piece out of any recording** and use it in your song. You can keep only the drums, the middle, the lows and more.
+- **Record** your voice, an instrument, a MIDI keyboard or the keys of your computer keyboard. Record as many takes as you like, and keep the best part of each.
+- **Turn a recording into something new.** Cut it into pieces, chop it into a beat, tune your singing, or put chords under it with one click.
+- **Play chords with one note.** Each note you place can bring a whole chord along.
+- **Take one part out of a recording**, such as the drums, the middle or the lows.
 - **Build your own drum kit** from any sounds, or cut a recording into pieces and play them.
 - **Mix** with a mixer and 30 effects, on one sample, one track or the whole song. Every setting can change over time.
 - **Export** as MP3, WAV, FLAC or MIDI, as one file or one file for each track. Music for a game or a video can repeat without a gap.
+- **Make it look like yours** with Light mode and 15 accent colors.
 
 Altone is available in English, Mandarin (Simplified) and Russian.
 
@@ -49,7 +54,7 @@ Start Altone and choose **Make your first song**. The tutorial guides you throug
 
 ## Your songs and your privacy
 
-Altone works without the internet. It has no account, no ads and no tracking. It does not send your songs anywhere and does not check for updates by itself, so look here for new versions.
+Altone works without the internet. It has no account, no ads and no tracking. It does not send your songs anywhere and does not check for updates by itself. **Help > Check for Updates** only opens this page in your browser.
 
 Your songs are ordinary files in `Music/Altone/Songs` on your computer.
 

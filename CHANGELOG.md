@@ -1,6 +1,40 @@
 # What changed in each version
 
-The newest version is at the top. In Altone, **Help > What's new** shows the same notes.
+The newest version is at the top. In Altone, **Help > What's new > More details** shows the same notes.
+
+## 1.0.3d
+
+Everything since 1.0.2b. Songs from older versions open as before. A song with pieces, takes or Tune may sound different in an older Altone.
+
+### New
+
+- A new Audio tab. Record starts right away, and when you stop, the recording is ready to play and edit.
+- Pieces: cut a recording, move, trim, copy and reverse the pieces, and change the pitch and volume of each. Nothing you cut is lost.
+- Chop cuts a recording at every sound or beat, and can put the pieces on the beat or on drum pads.
+- Tune moves each sung note to its pitch and shows what you sang and what it became.
+- Try this: one click for chords under your singing, a chopped loop, a deep voice and more.
+- Comfort reverb while you sing, a level meter in colors, and a button that keeps what you just sang without recording.
+- Effects show in the picture of the recording.
+- A place for lyrics and notes in every recording.
+- Takes. Press Record again to make another take of the same part. Every take stays in the sample, and you pick the one you like.
+- With Loop on, every round becomes a take. In Advanced, drag across the best part of each take to put them together.
+- Chords. Each note you place can bring a chord along. Click one of the faint notes to keep it as a note of your own.
+- Light mode, in Preferences under Appearance. Darker is darker, Lighter is lighter, and there are 15 accent colors.
+- The keys and drum pads beside the notes light up as they play.
+- Check for Updates in the Help menu opens the Altone page in your browser. Altone itself stays offline.
+- The timing test runs inside Preferences, with a number you can also type yourself.
+- New samples can have a key of their own, a count-in can be two beats, and you can choose the playback latency.
+
+### Changed
+
+- The tabs are now Notes and Audio. Notes is the old Editor, and Audio is for recordings. Both have their own Record button.
+- In the Notes tab there is a Play button after a take, and Space plays it.
+- The Extractor is now in the More menu of Audio. What you take out becomes a new sample, and the recording stays as it is.
+- Advanced now shows everything that Simplified shows.
+- Preferences has clearer names, a Scale slider in steps of 10%, and an example track that shows the height of new tracks.
+- A group shows the samples of its tracks, with their notes when there is room.
+- The tutorial has less waiting, and reminds you to save your song at the end.
+- Add effect scrolls down to the effects it offers.
 
 ## 1.0.2b
 

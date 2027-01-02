@@ -29,7 +29,7 @@ Check that you have the file for your chip, and macOS 13 or later.
 ## The sound crackles or stops
 
 1. Close other programs that use a lot of the processor.
-2. Turn on Advanced, open **Edit > Preferences > Sound**, and set **Playback** to **Safest, if you hear crackles**.
+2. Turn on Advanced, open **Edit > Preferences > Sound**, and set **Playback** to **High latency, stability**.
 3. Close Altone and open it again.
 
 Altone prepares heavy tracks in the background while you work, and then plays the finished sound. When the sound has gaps, it prepares more tracks and lets fewer notes ring at once until it is calm again. After you change a heavy track, it takes a few seconds until that one is ready again. If a song still crackles, wait a moment and play it again. The export is not affected and always comes out complete.
@@ -41,13 +41,15 @@ Altone prepares heavy tracks in the background while you work, and then plays th
 - Close other programs that use the microphone, such as video calls.
 - Check that **Preferences > Recording** shows the right microphone.
 
-**My recordings are late.** Run the timing test, described in the [Recorder part of the guide](guide.md#recorder). Bluetooth headphones add a delay of their own, so use a cable if you can.
+**My recordings are late.** Open **Edit > Preferences > Recording** and press **Test the timing**. The [guide](guide.md#line-recordings-up-with-the-song) describes it. Bluetooth headphones add a delay of their own, so use a cable if you can.
 
 **I hear the song in my recording.** The microphone hears your speakers. Use headphones.
 
+**Tune finds no notes.** It listens for one voice or one instrument at a time. It can't tune a chord or a whole song.
+
 ## My MIDI keyboard is not found
 
-Connect it before you open the Recorder. Then choose it from the input list, which says **Computer keyboard** at first. On Windows, another music program may hold the keyboard. Close that program and try again.
+Connect it, press **Record** in the **Notes** tab, and choose it from the input list, which says **Computer keyboard** at first. On Windows, another music program may hold the keyboard. Close that program and try again.
 
 ## A song is missing or damaged
 

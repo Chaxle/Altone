@@ -1,6 +1,6 @@
 # User guide
 
-This guide describes every window, tool, and setting in Altone 1.0.2b. If you are new, start with [Make a song from start to finish](first-song.md).
+This guide describes every window, tool, and setting in Altone 1.0.3d. If you are new, start with [Make a song from start to finish](first-song.md).
 
 On a Mac, use **⌘** where this guide says **Ctrl**, and **Option** where it says **Alt**.
 
@@ -11,12 +11,14 @@ On a Mac, use **⌘** where this guide says **Ctrl**, and **Option** where it sa
 - [Simplified and Advanced](#simplified-and-advanced)
 - [Library](#library)
 - [Timeline](#timeline)
-- [Editor for notes](#editor-for-notes)
+- [Write notes](#write-notes)
+- [Chords](#chords)
 - [Pickup: notes before bar 1](#pickup-notes-before-bar-1)
 - [Your own drum kit](#your-own-drum-kit)
-- [Editor for recordings](#editor-for-recordings)
-- [Recorder](#recorder)
-- [Extractor](#extractor)
+- [Record notes](#record-notes)
+- [Record with a microphone](#record-with-a-microphone)
+- [Edit a recording](#edit-a-recording)
+- [Extract a part of a recording](#extract-a-part-of-a-recording)
 - [Mixer](#mixer)
 - [Effects](#effects)
 - [Settings of the song](#settings-of-the-song)
@@ -43,6 +45,8 @@ On a Mac, use **⌘** where this guide says **Ctrl**, and **Option** where it sa
 | Slide | A note that bends to another pitch |
 | Pickup | Notes that start before bar 1 and lead into it |
 | Pad | One row of a drum kit, with one sound on it |
+| Piece | A part of a recording that you can move, trim and change by itself |
+| Take | One of several recordings of the same part |
 
 **Editing a sample changes every copy of it.** To change one copy only, right-click its clip and choose **Make unique** first.
 
@@ -51,7 +55,7 @@ On a Mac, use **⌘** where this guide says **Ctrl**, and **Option** where it sa
 ![Altone in Advanced](images/advanced.png)
 
 - **Library** on the left holds instruments, your samples, loops, and effects.
-- **Editor**, **Recorder**, and **Extractor** share the middle.
+- The **Editor** is in the middle. Its **Notes** tab is for samples made of notes, and its **Audio** tab is for recordings.
 - **Song**, **Track**, **Sample**, and **Sound** on the right hold the settings of the song and of what you selected.
 - **Timeline** at the bottom is your song. The tools are on its left. The volume of the whole song is on its right, with a button above it that opens the [mixer](#mixer).
 - The line at the very bottom tells you what you can do with the thing under the pointer.
@@ -69,13 +73,13 @@ Altone starts in Simplified. The **Advanced** button at the top right shows ever
 These are in Advanced only:
 
 - turning snapping off, triplets, and exact lengths in beats
-- **Slip**, **Quantize**, **Double length**, and **Halve length** in the Editor
+- **Slip**, **Quantize**, **Double length**, and **Halve length**
 - **Lock** on tracks
 - the pan and pitch of a track, and the stopwatches beside the settings of samples, sounds, and effects
 - the row of stems that shows how loud each note is
 - all scales (Simplified shows four)
-- section tempo, microphone channels, and the timing test
-- exact start and end, **Custom range**, **Cut at every hit**, and **Save as playable instrument** in the Extractor
+- section tempo
+- putting the best parts of several takes together, and the finer choices in **Chop**, **Tune**, and **Extract**
 - the **Editing**, **Sound**, and **Export** pages of Preferences
 
 ## Library
@@ -112,7 +116,7 @@ To pick several samples, hold **Ctrl** or **Shift** and click them. You can then
 
 ### Play
 
-- **Shift+Space** plays and pauses the song. **Space** plays the window you clicked last: Editor, Timeline, or Extractor.
+- **Shift+Space** plays and pauses the song. **Space** plays the window you clicked last, the Editor or the Timeline.
 - Click the ruler to move the playhead.
 - **I** and **O** set an in point and an out point. Then only the part between them plays. **Ctrl+Shift+X** clears them.
 - **Ctrl+L** plays the song or that part again and again.
@@ -142,7 +146,7 @@ Each track has **M** (mute), **S** (solo, to hear only this track), a volume num
 
 Select several tracks with **Ctrl+click**, or a range with **Shift+click**. Volume, mute, solo, color, height, and delete then apply to all of them.
 
-To make a group, right-click a track and choose **Group in a new group**. Drag other tracks into it by their names. The group's volume and effects change everything in it.
+To make a group, right-click a track and choose **Group in a new group**. Drag other tracks into it by their names. Click its arrow to fold it. A folded group still shows the clips of its tracks. The group's volume and effects change everything in it.
 
 ### Sections
 
@@ -159,11 +163,11 @@ Right-click a node to choose how the value moves to the next one: **Linear**, **
 
 In Advanced, the settings of samples, sounds, and effects have stopwatches too. Nodes in a sample repeat with it.
 
-## Editor for notes
+## Write notes
 
-![The Editor with sliding notes](images/editor.png)
+![The Notes tab with sliding notes](images/editor.png)
 
-Click the grid to place a note, or drag right for a longer one. Drag a note to move it and drag its ends to change its length. Double-click it to remove it. To select several notes, hold **Shift** and drag a box. Drum kits show the name of each drum in place of piano keys.
+Click the grid to place a note, or drag right for a longer one. Drag a note to move it and drag its ends to change its length. Double-click it to remove it. To select several notes, hold **Shift** and drag a box. Drum kits show the name of each drum in place of piano keys. Click a key or a name to hear it. They light up as they play.
 
 - **Key** and scale: the lighter rows sound right together. With **Stay in key** on, the notes you place or move land on them.
 - **Length** makes the sample 1, 2, or 4 bars long. You can also drag the end marker in the ruler.
@@ -174,11 +178,22 @@ Click the grid to place a note, or drag right for a longer one. Drag a note to m
 - **More** changes many notes at once: quantize to the grid, humanize, double or halve the length, move by an octave, straighten slides, or clear.
 - **Slip** (key **Y**, in Advanced) moves all notes earlier or later when you drag. Notes that leave one end come back at the other.
 
+## Chords
+
+![Three notes, each with its chord](images/chords.png)
+
+Press **Chord** and pick one. Every note you place or record then brings the chord along. The chord notes look fainter and follow your note when you move or stretch it.
+
+- **Fits the key** picks the chord that belongs to the key. The others, such as **Major**, **Minor 7th**, or **Power**, are the same on every note.
+- The arrows beside **Chord** go through the chords and play each one.
+- Select a note to change only its chord.
+- Click a faint note to make it a normal note, or press **Delete** to leave it out of the chord.
+
 ## Pickup: notes before bar 1
 
-![A sample with a pickup in the Editor](images/pickup.png)
+![A sample with a pickup in the Notes tab](images/pickup.png)
 
-Many melodies start a little early, before the first strong beat. Such a start is called a pickup. To add one to a sample of notes, drag the start marker in the ruler of the Editor to the left, or set **Pickup** in the **Sample** tab. Then place notes in the new space.
+Many melodies start a little early, before the first strong beat. Such a start is called a pickup. To add one to a sample of notes, drag the start marker in the ruler of the Notes tab to the left, or set **Pickup** in the **Sample** tab. Then place notes in the new space.
 
 - Bar 1 stays where it is on the timeline. The pickup plays just before it, over whatever is there, and the timeline shows it in a lighter shade.
 - When the sample repeats, its pickup leads into every round. In Advanced, turn off **Pickup before every round** to play it only once.
@@ -196,62 +211,94 @@ You can also select several recordings in **My samples**, right-click them, and 
 
 Click a pad in the **Sound** tab to set its name, volume, pitch, and length. **Stopped by** lets one pad cut another off, the way a closed hat stops an open one.
 
-**Cut a recording into a kit (Advanced):**
+**Cut a recording into a kit:**
 
-1. Open the recording in the [Extractor](#extractor) and press **Cut at every hit**. Lines appear where sounds start.
-2. Drag the slider to find more or fewer hits.
-3. Drag a line to move it, click to add one, and press **Delete** to remove the last one you touched. Click a piece to hear it, and untick the pieces you don't want.
-4. Press **Put on drum pads**, or **Make separate samples**.
+1. Open the recording in the **Audio** tab and choose **Chop > At every sound**.
+2. Move the cuts by dragging the edges of the pieces. Delete the pieces you don't want.
+3. Choose **Chop > Put the pieces on drum pads**, or **Make separate samples**.
 
-## Editor for recordings
+## Record notes
 
-A recording opens as a waveform.
+Open the **Notes** tab and press **Record** or **Shift+R**. Play the lettered keys on your computer keyboard. **Z** and **X** change the octave, **C** and **V** the loudness. A MIDI keyboard connects by itself when you choose it from the input list.
 
-- Drag the edges to trim it. Drag across it to select a part, then keep only that part, cut it out, silence it, or make a new sample from it.
-- Set a length in bars or beats to fit the recording to the song. It stretches, and its pitch stays the same. With **Follow tempo** on, it also keeps up when the tempo of the song changes.
-- Volume, pitch, fades, and reverse are in the bar above the waveform. Volume and fades show in the waveform.
-- **Slip** (key **Y**, in Advanced) moves the recording under its trimmed edges. Its length and place in the song stay the same.
+1. Move the playhead to where the recording should start.
+2. Press **Record** or **Space**. Altone counts one bar in.
+3. Play.
+4. Press **Space** to stop and keep it. Press **Space** again to hear it.
 
-After an import, Altone offers to match the recording to the song if it hears a steady beat with another tempo. You can also give the song the tempo of the recording.
+What you record lands on the timeline, where the playhead was when you started. It never covers another clip. **Add notes** plays the open sample round and round and adds what you play on every pass, which is good for building a beat. **Keep what I just played** saves notes that you played before you pressed Record.
 
-## Recorder
+## Record with a microphone
 
-![The Recorder, set to play notes on the computer keyboard](images/recorder.png)
+![The recording controls, with the level meter at the top](images/recording.png)
 
-Open the **Recorder** tab or press **Shift+R**. What you record lands on the timeline, where the playhead was when you started. It never covers another clip.
+Open the **Audio** tab and press **Record** or **Shift+R**. Altone counts in and starts. Press **Space** to stop. The recording is on the timeline and in the Audio tab, ready to play and edit. It can last ten minutes.
 
-1. Choose **Instrument** or **Microphone**.
-2. Move the playhead to where the recording should start.
-3. Press **Record** or **Space**. Altone counts one bar in.
-4. Play or sing.
-5. Press **Space** to stop and keep the take.
+- **The level meter:** your loudest notes should reach the green part. Quieter is fine. If it reaches the red end, move back a little.
+- **Comfort reverb** is a soft reverb that only you hear while you sing. It is not in the recording.
+- **Hear yourself** plays your voice back while you record. Wear headphones, so that the microphone does not hear the speakers.
+- **Keep what I just sang** keeps the last minute, for when you forgot to press Record. It works while the microphone is on.
+- **Backing track** sets how loud the song is while you record. It does not change the song.
 
-The Recorder stays open, so you can go again right away. **Ctrl+Z** removes a take you don't want.
+The small arrow beside **Record** starts a new sample, records the open one again, or opens all recording choices.
 
-**With an instrument**, play the lettered keys on your computer keyboard. **Z** and **X** change the octave, **C** and **V** the loudness. A MIDI keyboard connects by itself when you choose it from the input list. **Add to** plays the open sample round and round and adds what you play on every pass, which is good for building a beat. **Keep what I just played** saves notes that you played before you pressed Record.
+### Takes
 
-**With a microphone**, watch the level and aim for the green part. A recording can last ten minutes. Wear headphones, so that the microphone does not hear the song. **Hear yourself** plays your voice back while you record.
+Press **Record** again to record the open sample once more. Every take is kept. The **Takes** button appears once there are two. Click a take to use it and hear it.
 
-By default, Altone records in stereo when the two sides differ, and in mono when you have one microphone on one input. In Advanced, or in **Preferences > Recording**, you can choose this yourself.
+With **Loop** on, every round becomes a take. In Advanced, choose **Takes > Use the best part of each take** and drag across the best part of each one to put them together.
 
-If your recordings sit a little late, turn on Advanced and press **Test** beside **Timing**. Altone plays five beeps, listens for them, and corrects later recordings. Hold the microphone near the speaker for this.
+**Record this part** records only the selected piece again. Everything around it stays.
 
-**Backing track** sets how loud the song is while you record. It does not change the song.
+### Line recordings up with the song
 
-## Extractor
+If your recordings sit a little late, open **Preferences > Recording** and press **Test the timing**. Altone plays five beeps, listens for them, and corrects later recordings. Hold the microphone near the speaker, or near your headphones. You can also type the number yourself.
 
-![The Extractor with a song loaded](images/extractor.png)
+## Edit a recording
 
-The Extractor takes a part out of a recording and makes a sample of it. It opens audio and video files. **Use my current song** opens your own song.
+![A recording in the Audio tab, cut into pieces](images/audio.png)
 
-1. Drop a file on the Extractor or press **Open audio file**.
-2. Choose how much to use: **All**, **1 bar**, **2 bars**, or **4 bars**. Drag the marked part to where you want it. In Advanced you can drag its edges freely.
-3. Under **Isolate**, choose what to keep.
-4. Press **Save as sample**, or **Save and add to timeline**.
+Nothing you cut or trim is lost. Drag an edge outward to bring the sound back, or choose **More > Bring the whole recording back**.
 
-| Isolate | What it keeps |
+### Pieces
+
+- **Cut:** choose **Razor** and click, or press **Ctrl+K** at the playhead.
+- **Move** a piece by dragging it. **Trim** it by dragging an edge.
+- **Delete** leaves a gap. **Shift+Delete** closes it.
+- **Copy** with **Ctrl+C** and **Ctrl+V**, or **Ctrl+D**.
+- Click a piece to change its pitch, volume and fades, or to play it in reverse.
+
+### Chop
+
+**Chop** cuts the whole recording at once: at every sound, or at every beat. Then it offers to put the pieces on the beat, so that they loop in time. The same menu puts the pieces on [drum pads](#your-own-drum-kit) or makes a sample of each. **Surprise me** makes a new loop from them every time.
+
+### Try this
+
+The buttons under the recording change it with one click. **With chords** puts soft chords under your singing, on a track of their own. **In tune**, **Chopped**, **Deep**, **Radio** and **Echo** do what they say, and **Original** takes you back.
+
+### Tune
+
+![Tune, with lines for what was sung and what it became](images/tune.png)
+
+Turn on **Tune** in the **Sound** tab. It moves each sung note to its pitch and plays the result. One line shows what you sang, the other what it became. Switch between **What you sang** and **After Tune** to hear the difference.
+
+- **How much?** has **A little**, **In tune**, and **Robot**. Advanced has two exact settings.
+- **Which notes can it use?** With **Any note**, each note goes to the closest one. You don't need to know the key.
+
+Tune works on one voice or one instrument at a time, not on chords.
+
+### Length and tempo
+
+Set a length in bars or beats to fit the recording to the song. It stretches, and its pitch stays the same. With **Follow tempo** on, it also keeps up when the tempo of the song changes. After an import, Altone offers to match the recording to the song if it hears a steady beat with another tempo. You can also give the song the tempo of the recording.
+
+**Words and notes** in the Sound tab is a place for lyrics, or for what an idea is for.
+
+## Extract a part of a recording
+
+Open a recording in the **Audio** tab and select the pieces you want, or nothing for all of it. Open **More** and choose what to keep. It becomes a new sample, and the recording stays as it is. To take something out of your own song, press **Use my current song** in the empty Audio tab.
+
+| Extract | What it keeps |
 | --- | --- |
-| Everything | The recording as it is |
 | Drums and hits | Short, sharp sounds |
 | Notes and chords | Sounds that hold a pitch |
 | Center | What is the same left and right, often the vocal or bass |
@@ -259,9 +306,9 @@ The Extractor takes a part out of a recording and makes a sample of it. It opens
 | Lows, Mids, Highs | Below 250 Hz, 250 Hz to 4 kHz, above 4 kHz |
 | Custom range | What lies between two limits you set (Advanced) |
 
-Isolate works on up to 60 seconds at a time. It separates by frequency and by stereo position. It can't take a finished song apart into a clean vocal and clean drums.
+It works on up to 60 seconds at a time. It separates by frequency and by stereo position. It can't take a finished song apart into a clean vocal and clean drums.
 
-**Match song tempo** makes the recording faster or slower to fit your song. In Advanced, **Save as playable instrument** lets you play the sound as notes, and **Cut at every hit** cuts it into [pieces for a drum kit](#your-own-drum-kit).
+**Make a playable instrument**, in the same menu, lets you play the sound as notes.
 
 Only use recordings that you made or are allowed to use.
 
@@ -418,14 +465,16 @@ Altone makes a new safety copy only when the last one is at least five minutes o
 
 ![The Appearance page of Preferences](images/preferences.png)
 
+![Altone in Light mode](images/light-mode.png)
+
 Open **Edit > Preferences** or press **Ctrl+,**. On a Mac it is also in the **Altone** menu. Every change counts at once.
 
 | Page | What you can set |
 | --- | --- |
-| General | Language, which mode Altone opens in, and the welcome screen |
-| Appearance | How dark the panels are, the accent color, the size of everything, and the height of new tracks |
-| Editing | What Space plays, snapping, Stay in key, and the length and key of new samples |
-| Sound | Speakers, preview volume, and safer playback if you hear crackles |
+| General | Language, the starting mode, and the welcome screen |
+| Appearance | Light mode or how dark the panels are, one of 15 accent colors, the scale of everything, and the height of new tracks |
+| Editing | What Space plays, snapping, Stay in key, the key of new songs, and the length and key of new samples |
+| Sound | Speakers, preview volume, and the playback latency |
 | Recording | Microphone, mono or stereo, count-in, metronome, and the timing test |
 | Export | Folder, file type, quality, your artist name, and the names of intro and loop files |
 | Files | Where songs and sounds are, and how many safety copies to keep |

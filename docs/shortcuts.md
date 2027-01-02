@@ -15,7 +15,7 @@ Where Altone and Adobe Premiere Pro have the same action, the shortcuts are the 
 | Section | G |
 | Hand | H |
 | Zoom | Z |
-| Slip, in the Editor (Advanced) | Y |
+| Slip, in Notes and Audio (Advanced) | Y |
 
 ## Playback
 
@@ -65,17 +65,29 @@ Where Altone and Adobe Premiere Pro have the same action, the shortcuts are the 
 | Taller timeline | ` |
 | Go to a panel | Shift+1 to Shift+5 |
 
-## Recorder
+## Recording
 
-These keys work while the Recorder is open.
+These keys work while the recording controls are open.
 
 | Action | Key |
 | --- | --- |
-| Open or close the Recorder | Shift+R |
-| Start recording, or stop and keep the take | Space |
+| Start recording, or close the recording controls | Shift+R |
+| Start recording, or stop and keep it | Space |
 | Play notes | A to L, and W to P |
 | Octave down, octave up | Z, X |
 | Softer, louder | C, V |
+
+## Audio tab
+
+| Action | Key |
+| --- | --- |
+| Move tool, Razor tool | V, C |
+| Cut at the playhead | Ctrl+K |
+| Copy, paste, duplicate the selected pieces | Ctrl+C, Ctrl+V, Ctrl+D |
+| Delete the selected pieces | Del |
+| Delete them and close the gap | Shift+Del |
+| Select several pieces | Shift+drag |
+| Move the sound inside a piece (Advanced) | Y |
 
 ## File
 

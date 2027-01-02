@@ -21,9 +21,9 @@ Export calculates the song again from the start instead of recording what you he
 
 ## Internet and permissions
 
-The window can only load files that came with Altone. It blocks every connection to the internet. A link in **Credits** opens in your normal browser.
+The window can only load files that came with Altone. It blocks every connection to the internet. Links in **Credits**, and **Help > Check for Updates**, open in your normal browser.
 
-Altone uses the microphone only while the microphone is chosen in the Recorder. It does not use the camera.
+Altone opens the microphone when you record with it. It stays on for the next take until you press **Turn it off**, and a line above the recording says so. It does not use the camera.
 
 ## Where files are
 
@@ -44,7 +44,7 @@ An `.altone` file is JSON text in UTF-8:
 ```json
 {
 	"loopline": 1,
-	"app": "1.0.2b",
+	"app": "1.0.3d",
 	"project": { "v": 2, "name": "My song", "bpm": 100, "sig": [4, 4], "samples": {}, "tracks": [] },
 	"audio": { "<id>": "<WAV file as base64>" }
 }
@@ -52,7 +52,7 @@ An `.altone` file is JSON text in UTF-8:
 
 - `loopline` was the working title of Altone. It marks the file as a song.
 - `app` is the version that saved it. Files from 1.0.0 don't have it.
-- `project.v` is the version of the format. Altone does not open a file with a higher number than it knows, and says that the song needs a newer Altone. Altone 1.0.2b writes version 2. It opens older songs, but 1.0.1 and 1.0.0 can't open songs saved by 1.0.2b.
+- `project.v` is the version of the format. Altone does not open a file with a higher number than it knows, and says that the song needs a newer Altone. Altone 1.0.3d writes version 2. It opens older songs, but 1.0.1 and 1.0.0 can't open songs saved by 1.0.3d.
 
 All times are in quarter notes, called beats here, and not in seconds. A tempo change therefore moves nothing.
 
@@ -78,9 +78,11 @@ Samples, tracks, and the song have a list `fx` with their effects in order, and 
 
 A sample with a pickup has `lead`, the beats before its bar 1. Notes in the pickup have negative start times. A drum kit of your own is an instrument with a list of `pads`, each with its pitch, name, and the part of a recording it plays.
 
+A chord note has `of`, the id of the note it follows. A recording keeps the sound as it was recorded. Its pieces, takes and Tune settings are lists beside it, so every change can be taken back.
+
 ## Limits
 
 - One recording can last ten minutes.
-- Isolate in the Extractor works on up to 60 seconds.
+- **Extract** works on up to 60 seconds.
 - Tempo goes from 40 to 220 bpm.
 - Recordings stay in memory without compression. One minute of mono at 48 kHz takes about 11.5 MB, and stereo takes twice that.

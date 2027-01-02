@@ -6,7 +6,7 @@ Download the file for your computer from the **Releases** section of the project
 
 You need a 64-bit Windows 10 or Windows 11, and about 350 MB of free space.
 
-1. Open `Altone-1.0.2b-windows.exe`.
+1. Open `Altone-1.0.3d-windows.exe`.
 2. If you see **Windows protected your PC**, click **More info**, then **Run anyway**.
 3. Click **Next** or **Install** until Altone is installed, then click **Finish**.
 
@@ -39,11 +39,11 @@ The first time you record, macOS asks whether Altone may use the microphone.
 
 Altone does not look for updates by itself, because it never uses the internet. When there is a new version:
 
-1. Close Altone.
-2. Download the new version.
+1. Choose **Help > Check for Updates**. It opens the project page in your browser. Your version is in **Help > Credits**.
+2. Download the new version and close Altone.
 3. **Windows:** open the new installer. It tells you which version you have and asks whether to update. **Mac:** unpack the zip, drag Altone to **Applications**, and choose **Replace**.
 
-Your songs, sounds and settings stay as they are. After an update, Altone shows once what is new. **Help > What's new** shows it again.
+Your songs, sounds and settings stay as they are. After an update, Altone shows once what is new. **Help > What's new** shows it again, and **More details** there lists everything.
 
 ## Go back to an older version
 
